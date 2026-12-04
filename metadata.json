@@ -2,7 +2,7 @@
   "meta": {
     "build": {
       "build-date": "2026-12-04",
-      "ci-build-number": "1.0.226",
+      "ci-build-number": "1.0.227",
       "ci-project": "maryland-dsd/law-xml",
       "codified-date": "2026-12-04",
       "platform": {
@@ -12,11 +12,11 @@
       "publication": "publication/2026-11-24",
       "repositories": [
         {
-          "commit": "2b341a5e3dc80233f3d32a4a08a6ffbc96090aba",
+          "commit": "e0699983a9253c02b09d01b4c18c9879cb7b413f",
           "name": "maryland-dsd/law-xml"
         },
         {
-          "commit": "f80d251c0f8d272ef74f60fd9931c76456f6b56d",
+          "commit": "d4e6050e72dc66a10e1737c0c0708a60393db677",
           "name": "maryland-dsd/law-xml-codified"
         }
       ],
