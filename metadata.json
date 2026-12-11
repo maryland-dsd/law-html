@@ -4,7 +4,7 @@
       "build-date": "2026-12-11",
       "ci-build-number": "1.0.228",
       "ci-project": "maryland-dsd/law-xml",
-      "codified-date": "2026-09-04",
+      "codified-date": "2026-09-11",
       "platform": {
         "reproducible": "true",
         "version": "2.24.3"
@@ -16,7 +16,7 @@
           "name": "maryland-dsd/law-xml"
         },
         {
-          "commit": "eb48da15f893c87d90ad09122a504969d54380ed",
+          "commit": "289521e73a4d428be4176e0ff0d1d45097c2a6a5",
           "name": "maryland-dsd/law-xml-codified"
         }
       ],
