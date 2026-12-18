@@ -1,8 +1,10 @@
 {
   "meta": {
     "build": {
-      "build-date": "2026-12-17",
-      "codified-date": "2026-12-16",
+      "build-date": "2026-12-18",
+      "ci-build-number": "1.0.231",
+      "ci-project": "maryland-dsd/law-xml",
+      "codified-date": "2026-12-18",
       "platform": {
         "reproducible": "true",
         "version": "2.24.4"
@@ -10,11 +12,11 @@
       "publication": "publication/2026-12-10",
       "repositories": [
         {
-          "commit": "4e982d26a207400a4a6017157b496d761849d10d",
+          "commit": "0b030b683cd98e3c372501c29cccc40ef8dc2086",
           "name": "maryland-dsd/law-xml"
         },
         {
-          "commit": "fc846f7d709faeb20d13a3512e454b242f735203",
+          "commit": "f7d65ec959bdb93a286178dbe3d32835e88d5759",
           "name": "maryland-dsd/law-xml-codified"
         }
       ],
@@ -48,7 +50,7 @@
         "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
       },
       {
-        "after-date": "2027-06-15",
+        "after-date": "2027-06-16",
         "days-after-publication": "180",
         "license": "CC0-1.0",
         "rights": "<p>This version of the laws and codes on this website is dedicated to the public domain under the <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a> license.</p>",
